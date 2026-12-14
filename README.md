@@ -4,6 +4,8 @@
 
 **Live product:** [roledost.app](https://roledost.app) · A WiseNtry product · Currently in beta
 
+![Roledost live site](https://image.thum.io/get/width/1280/crop/800/https://roledost.app)
+
 > **Scope note:** this repository is a **product case study**, not the source code. Roledost is a live product with a private codebase; this repo documents the problem, what I built, the product decisions, and a high-level architecture overview ([`architecture.md`](architecture.md)). No private code, credentials, or user data are included.
 
 ## About Roledost
